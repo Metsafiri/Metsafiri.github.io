@@ -1,0 +1,26 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.metsafiri.ario",
+      "sha256_cert_fingerprints": [
+        "F7:67:1D:44:23:B9:60:26:BE:60:11:9B:24:FC:F8:06:27:E6:F8:BE:69:A5:3A:11:96:88:D1:6A:99:A1:20:37"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.metsafiri.ario.barber",
+      "sha256_cert_fingerprints": [
+        "F7:67:1D:44:23:B9:60:26:BE:60:11:9B:24:FC:F8:06:27:E6:F8:BE:69:A5:3A:11:96:88:D1:6A:99:A1:20:37"
+      ]
+    }
+  }
+]
